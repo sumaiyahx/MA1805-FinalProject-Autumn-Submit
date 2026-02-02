@@ -1,0 +1,5 @@
+# Final-project-autumn
+
+What inspired me for this project was my love for photography and views. I believe looking at certain views can evoke feelings of serenity and I want others to feel the same when clicking through my project. That is also why I added calming music to the background to add a sense of relaxation.
+At first I had the idea of chopping up the images and making it into a game where each image could be matched up, but it did not work so I decided to just make it interactive where you can have a relaxing time enjoying each image. I used p5.js for templates (https://p5js.org/tutorials/animating-with-media-objects/) and edited it to fit my project. Another thing I struggled with was aligning and sizing the photos next to each other so I just played around with the x and y coordinates until I was pleased with the outcome.
+Overall, referring back to p5.js's tutorials helped me feel a bit more confident with coding as it had steps and tutorials i could follow. 
